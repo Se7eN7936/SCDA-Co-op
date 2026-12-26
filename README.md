@@ -10,13 +10,18 @@ One of you hacks the door while the other watches the corridor. One slips throug
 
 > **Test version, downloads by invite.** [How to get in](#want-in)
 
+## Upcoming update
+
+Finished and on its way to testers:
+
+- 🚀 **Launcher:** first-time setup finds your game by itself. It checks Steam first, then searches your C drive. If it still can't find it, you choose the file in a window.
+
 ## Latest updates
 
 We're actively working on this. Every fix gets posted here, newest first.
 
 **26 December 2026**
 
-- 🚀 **Launcher:** first-time setup finds your game by itself. If it can't, you choose the file in a window. *Coming in the next update.*
 - 🔧 **Shanghai:** fixed a crash during the opening helicopter scene.
 - 🔧 **Iceland:** the searchlight now lights the ground it points at.
 - 🔧 **Iceland:** the holes in the ice now have water in them.
