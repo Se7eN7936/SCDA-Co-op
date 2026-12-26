@@ -58,7 +58,7 @@ We're also fixing things the original PC version left unfinished.
 
 ## Where it stands
 
-The missions load and run in co-op, and new fixes are going in all the time. So far we've tested with both players on one PC. **Next up: two players on two PCs.** Expect bugs, and expect them to get fixed.
+The missions load and run in co-op, and new fixes are going in all the time. **It's been tested with two players on two PCs.** It's still a test version, so expect bugs, and expect them to get fixed.
 
 ⭐ **Star this page** to keep it handy, or click **Watch** to hear when it changes.
 
