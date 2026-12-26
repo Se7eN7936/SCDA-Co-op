@@ -130,6 +130,8 @@ Downloads are invite only while we test.
 
 Already invited? Sign in to GitHub and open the [releases page](https://github.com/Se7eN7936/Splinter-Cell-Double-Agent-Co-op/releases). A "404" there means you're not signed in or not invited yet.
 
+Using the zip? The launcher can't update it while downloads are invite only, so get each new version from the releases page.
+
 ---
 
 *A fan project, not connected to Ubisoft. Splinter Cell and Double Agent belong to Ubisoft.*
