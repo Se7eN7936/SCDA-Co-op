@@ -10,6 +10,18 @@ One of you hacks the door while the other watches the corridor. One slips throug
 
 > **Test version, downloads by invite.** [How to get in](#want-in)
 
+## Latest updates
+
+We're actively working on this. Every fix gets posted here, newest first.
+
+**26 December 2026**
+
+- 🔧 **Shanghai:** fixed a crash during the opening helicopter scene. *Coming in the next update.*
+- 🔧 **Iceland:** the searchlight now lights the ground it points at.
+- 🔧 **Iceland:** the holes in the ice now have water in them.
+- 🔧 **Dev Menu:** bringing your partner to you no longer leaves them stuck in the swimming animation.
+- 🚀 **Launcher:** new "Check for updates" button, and it updates itself without opening a web page.
+
 ## Two Sams, one mission
 
 **Shanghai.** Your partner is in the helicopter with you, high above the city lights.
