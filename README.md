@@ -16,7 +16,7 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **26 December 2026**
 
-- 🔧 **Shanghai:** fixed a crash during the opening helicopter scene. *Coming in the next update.*
+- 🔧 **Shanghai:** fixed a crash during the opening helicopter scene.
 - 🔧 **Iceland:** the searchlight now lights the ground it points at.
 - 🔧 **Iceland:** the holes in the ice now have water in them.
 - 🔧 **Dev Menu:** bringing your partner to you no longer leaves them stuck in the swimming animation.
