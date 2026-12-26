@@ -16,6 +16,7 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **26 December 2026**
 
+- 🚀 **Launcher:** first-time setup finds your game by itself. If it can't, you choose the file in a window. *Coming in the next update.*
 - 🔧 **Shanghai:** fixed a crash during the opening helicopter scene.
 - 🔧 **Iceland:** the searchlight now lights the ground it points at.
 - 🔧 **Iceland:** the holes in the ice now have water in them.
