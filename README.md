@@ -2,13 +2,29 @@
 
 ### Sam Fisher doesn't have to go in alone anymore.
 
-![Sam Fisher on the ice in Iceland, beside a hole in the ice](pictures/ice-hole-after.jpg)
+![Two Sam Fishers in SWAT gear on a ship at night, the Statue of Liberty lit up beside them](pictures/coop-new-york.jpg)
 
 Double Agent's campaign was built for one player. **This mod puts two of you in it.** Same missions, same guards, same shadows, with a friend beside you.
 
 One of you hacks the door while the other watches the corridor. One slips through JBA headquarters while the other keeps the guards in sight. And when it all goes wrong, at least you have someone to blame.
 
 > **Test version, downloads by invite.** [How to get in](#want-in)
+
+## Two Sams, one mission
+
+**Shanghai.** Your partner is in the helicopter with you, high above the city lights.
+
+![Both players in the helicopter with Shanghai at night in the windows](pictures/coop-shanghai.jpg)
+
+**Cozumel.** One takes the call, the other keeps an eye on the balcony.
+
+![Both players in a hotel room, one of them with glowing goggles](pictures/coop-cozumel.jpg)
+
+**Kinshasa.** Rifles on your backs, side by side in the truck, about to climb out into a war zone.
+
+![Both players with rifles in the back of a truck](pictures/coop-kinshasa.jpg)
+
+*Taken in the game with both players in the mission. Cropped and brightened, nothing added.*
 
 ## What you get
 
