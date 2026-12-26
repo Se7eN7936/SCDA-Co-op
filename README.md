@@ -132,6 +132,10 @@ Already invited? Sign in to GitHub and open the [releases page](https://github.c
 
 Using the zip? The launcher can't update it while downloads are invite only, so get each new version from the releases page.
 
+## Support the mod
+
+Enjoying it? You can [**buy me a coffee ☕**](https://buymeacoffee.com/se7en7936). Completely optional, always appreciated.
+
 ---
 
 *A fan project, not connected to Ubisoft. Splinter Cell and Double Agent belong to Ubisoft.*
