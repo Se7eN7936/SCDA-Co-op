@@ -22,6 +22,18 @@ We're actively working on this. Every fix gets posted here, newest first.
 - 🔧 **Dev Menu:** bringing your partner to you no longer leaves them stuck in the swimming animation.
 - 🚀 **Launcher:** new "Check for updates" button, and it updates itself without opening a web page.
 
+**Fixed earlier**
+
+- 🔧 **JBA HQ:** guards no longer spot you through solid walls and pillars.
+- 🔧 **JBA HQ:** guards tell the two players apart, so one player's mistake doesn't expose the other.
+- 🔧 **Hackpads:** the numbers are readable again.
+- 🔧 **Prison:** fixed a random crash while the mission loads.
+- 🔧 **Equipment wheel:** all the slots stay together in widescreen.
+- 🔧 **Sound settings:** you can open them in the middle of a mission.
+- 🔧 **Controller:** works on hackpads, keypads, choice menus and the options pages.
+
+[See the before and after pictures](#before-and-after)
+
 ## Two Sams, one mission
 
 **Shanghai.** Your partner is in the helicopter with you, high above the city lights.
@@ -54,7 +66,25 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 ## Before and after
 
-We're also fixing things the original PC version left unfinished.
+**JBA HQ: guards no longer see you through walls**
+
+There's a thick pillar between the guard and the player at this door. Before the fix, the guard saw straight through it and the mission failed. Now you can finish the hack in peace.
+
+| Before: caught through the pillar | After: still hacking, unseen |
+|---|---|
+| ![Mission failing, with the message Doing suspicious action](pictures/pillar-before.jpg) | ![The hack carries on with nobody noticing](pictures/pillar-after.jpg) |
+
+**Hackpads: numbers you can read**
+
+| Before | After |
+|---|---|
+| ![Hackpad with scattered, overlapping digits](pictures/hackpad-before.jpg) | ![Hackpad with digits in neat columns](pictures/hackpad-after.jpg) |
+
+**Equipment wheel: everything in its place**
+
+| Before | After |
+|---|---|
+| ![Equipment wheel with slots out of place](pictures/wheel-before.jpg) | ![Equipment wheel with all slots together](pictures/wheel-after.jpg) |
 
 **Iceland: the ice holes finally have water**
 
@@ -67,6 +97,22 @@ We're also fixing things the original PC version left unfinished.
 | Before | After |
 |---|---|
 | ![Searchlight without light on the ground](pictures/floodlight-before.jpg) | ![Searchlight with light on the ground](pictures/floodlight-after.jpg) |
+
+**Dev Menu: no more swimming on dry land**
+
+Bring your partner to you while they're in the water, and they now land on their feet.
+
+| Before | After |
+|---|---|
+| ![Partner floating in a swimming pose above the snow](pictures/swim-before.jpg) | ![Partner crouched on the snow](pictures/swim-after.jpg) |
+
+**Options: sound settings during a mission**
+
+| Before | After |
+|---|---|
+| ![Options page with Sound greyed out](pictures/sound-before.jpg) | ![Options page with Sound available](pictures/sound-after.jpg) |
+
+*All taken in the game. The "before" pictures were taken without our fixes, and the darker ones are brightened so you can see what's going on.*
 
 ## Where it stands
 
