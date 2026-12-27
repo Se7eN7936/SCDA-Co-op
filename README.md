@@ -20,6 +20,9 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **27 December 2026**
 
+- 🔧 **Hearing:** guards hear you again after you load a save. If you had quit the game in between, they could stay deaf for a long time. This bug is in the original game too.
+- 🔧 **JBA HQ:** Emile's bedroom door now opens. The prompt used to flash up and vanish, another bug from the original game.
+- 🔧 **Gadgets:** upgrades you earn with secondary objectives now stay with both of you in the next missions. The original release wiped them every time.
 - 🔧 **Prison:** player 2 now stays put while Jamie talks to player 1 in the cell, so the conversation can't be cut short. They can still look around, and can move again as soon as it's over.
 - 🔧 **Hatches:** if one of you blocks a hatch and it swings shut, you can open it again. Before, it stayed shut for good.
 - 🔧 **JBA HQ:** when someone tells you to follow them, that now means both of you. If player 2 wanders off, they get called back and trust drops until they return.
