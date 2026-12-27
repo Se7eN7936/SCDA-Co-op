@@ -20,6 +20,9 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **27 December 2026**
 
+- 🔧 **Iceland:** you can no longer fall out of the plane on your own. The jump starts once both of you are at the ramp.
+- 🔧 **Iceland:** either player can help John over the ice fence. Before, the game always picked player 1, even from far away.
+- 🔧 **Iceland:** the opening music is about a quarter quieter, so you can hear what people are saying.
 - 🔧 **Prison:** player 1 no longer gets pulled out of the cell and into the guard tower during the opening scene with Jamie.
 - 🚀 **Launcher:** first-time setup finds your game by itself. It checks Steam first, then searches your C drive. If it still can't find it, you choose the file in a window.
 
