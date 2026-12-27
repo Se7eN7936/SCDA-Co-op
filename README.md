@@ -20,6 +20,8 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **27 December 2026**
 
+- 🔧 **Prison:** player 2 now stays put while Jamie talks to player 1 in the cell, so the conversation can't be cut short. They can still look around, and can move again as soon as it's over.
+- 🔧 **Hatches:** if one of you blocks a hatch and it swings shut, you can open it again. Before, it stayed shut for good.
 - 🔧 **JBA HQ:** when someone tells you to follow them, that now means both of you. If player 2 wanders off, they get called back and trust drops until they return.
 - 🔧 **Trust meter:** player 2's bar now moves when trust is dropping, and says why.
 - 🔧 **Iceland:** you can no longer fall out of the plane on your own. The jump starts once both of you are at the ramp.
@@ -147,6 +149,8 @@ Bring your partner to you while they're in the water, and they now land on their
 ## Where it stands
 
 The missions load and run in co-op, and new fixes are going in all the time. **It's been tested with two players on two PCs.** It's still a test version, so expect bugs, and expect them to get fixed.
+
+**Known problem, prison:** a player can get stuck in the hole behind the poster, and the game can freeze if you're both right next to it. For now, go through one at a time, standing up, with your partner a few steps back.
 
 ⭐ **Star this page** to keep it handy, or click **Watch** to hear when it changes.
 
