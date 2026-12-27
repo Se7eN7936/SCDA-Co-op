@@ -12,14 +12,16 @@ One of you hacks the door while the other watches the corridor. One slips throug
 
 ## Upcoming update
 
-Finished and on its way to testers:
-
-- 🚀 **Launcher:** first-time setup finds your game by itself. It checks Steam first, then searches your C drive. If it still can't find it, you choose the file in a window.
-- 🔧 **Prison:** player 1 no longer gets pulled out of the cell and into the guard tower during the opening scene with Jamie.
+Nothing waiting right now. Finished fixes show up here before they go out.
 
 ## Latest updates
 
 We're actively working on this. Every fix gets posted here, newest first.
+
+**27 December 2026**
+
+- 🔧 **Prison:** player 1 no longer gets pulled out of the cell and into the guard tower during the opening scene with Jamie.
+- 🚀 **Launcher:** first-time setup finds your game by itself. It checks Steam first, then searches your C drive. If it still can't find it, you choose the file in a window.
 
 **26 December 2026**
 
@@ -81,7 +83,7 @@ There's a thick pillar between the guard and the player at this door. Before the
 |---|---|
 | ![Mission failing, with the message Doing suspicious action](pictures/pillar-before.jpg) | ![The hack carries on with nobody noticing](pictures/pillar-after.jpg) |
 
-**Prison: no more teleporting out of your cell** *(upcoming update)*
+**Prison: no more teleporting out of your cell**
 
 If player 1 pressed jump while Jamie was talking, a vent on the other side of the prison could pull them in. Now they stay where they should.
 
