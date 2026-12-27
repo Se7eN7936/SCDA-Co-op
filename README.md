@@ -15,6 +15,7 @@ One of you hacks the door while the other watches the corridor. One slips throug
 Finished and on its way to testers:
 
 - 🚀 **Launcher:** first-time setup finds your game by itself. It checks Steam first, then searches your C drive. If it still can't find it, you choose the file in a window.
+- 🔧 **Prison:** player 1 no longer gets pulled out of the cell and into the guard tower during the opening scene with Jamie.
 
 ## Latest updates
 
@@ -79,6 +80,14 @@ There's a thick pillar between the guard and the player at this door. Before the
 | Before: caught through the pillar | After: still hacking, unseen |
 |---|---|
 | ![Mission failing, with the message Doing suspicious action](pictures/pillar-before.jpg) | ![The hack carries on with nobody noticing](pictures/pillar-after.jpg) |
+
+**Prison: no more teleporting out of your cell** *(upcoming update)*
+
+If player 1 pressed jump while Jamie was talking, a vent on the other side of the prison could pull them in. Now they stay where they should.
+
+| Before: in a vent in the guard tower | After: still in the cell with Jamie |
+|---|---|
+| ![Player 1 inside a dark metal vent](pictures/jail-before.jpg) | ![Player 1 in the cell, facing Jamie through the door](pictures/jail-after.jpg) |
 
 **Hackpads: numbers you can read**
 
