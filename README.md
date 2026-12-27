@@ -20,6 +20,8 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **27 December 2026**
 
+- 🔧 **JBA HQ:** when someone tells you to follow them, that now means both of you. If player 2 wanders off, they get called back and trust drops until they return.
+- 🔧 **Trust meter:** player 2's bar now moves when trust is dropping, and says why.
 - 🔧 **Iceland:** you can no longer fall out of the plane on your own. The jump starts once both of you are at the ramp.
 - 🔧 **Iceland:** either player can help John over the ice fence. Before, the game always picked player 1, even from far away.
 - 🔧 **Iceland:** the opening music is about a quarter quieter, so you can hear what people are saying.
@@ -85,6 +87,14 @@ There's a thick pillar between the guard and the player at this door. Before the
 | Before: caught through the pillar | After: still hacking, unseen |
 |---|---|
 | ![Mission failing, with the message Doing suspicious action](pictures/pillar-before.jpg) | ![The hack carries on with nobody noticing](pictures/pillar-after.jpg) |
+
+**JBA HQ: "follow me" means both of you**
+
+Jamie leads the way, but player 2 has walked off. Before, nobody cared. Now Jamie turns to player 2 and calls them back, and JBA trust drops until they return.
+
+| Before: Jamie ignores player 2 | After: "Follow Jamie", and trust is dropping |
+|---|---|
+| ![Jamie at the top of the stairs with his arms crossed, looking away from player 2](pictures/follow-before.jpg) | ![Jamie facing player 2, with the JBA trust bar going down](pictures/follow-after.jpg) |
 
 **Prison: no more teleporting out of your cell**
 
