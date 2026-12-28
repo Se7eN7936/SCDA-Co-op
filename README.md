@@ -86,8 +86,6 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 🕹️ **Controller support where the PC version fell short.** Hackpads, keypads, choice menus and the options pages all work with a controller.
 
-🛠️ **A built-in Dev Menu.** Jump to any mission, bring your partner to you, tick off objectives, save, and more.
-
 🔧 **Fixes for a 2006 classic.** A random crash in the prison mission is gone, the equipment wheel stays together in widescreen, and sound settings open in the middle of a mission.
 
 ## Before and after
