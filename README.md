@@ -20,6 +20,13 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **28 December 2026**
 
+- 🔧 **New York:** after "Load last save", player 2 now ends up on deck with player 1. Before, they were left on the ladder or fell into the water, which failed the mission.
+- 🔧 **Shanghai:** player 1 no longer gets stuck for good after landing on the hotel roof.
+- 🔧 **Prison:** fixed another random crash, this one right as the mission starts. It's a bug from the original game.
+- 🔧 **Hackpads:** the numbers are readable on computers too, not just on doors.
+- 🔧 **JBA HQ:** sleeping guards stay asleep when player 2 walks past.
+- 🔧 **JBA HQ:** in the last part, player 2 starts on the ground next to the van instead of on its roof.
+- 🔧 **JBA HQ:** only player 1 has to close the guidelines page at the start of a mission.
 - 🔧 **Resolution:** the resolution box in the video options works in co-op. Pick anything from 640x480 up to 4K, even in the middle of a mission, and it changes for both of you at once. Before, the box could be empty.
 - 🔧 **Prison:** the hole behind the poster now works for both of you. The game no longer freezes when one of you is in the hole and the other is right in front of it.
 - 🔧 **Prison:** holding the stick forward while tearing the poster off no longer throws you out of the level.
