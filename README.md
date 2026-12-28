@@ -18,6 +18,12 @@ Nothing waiting right now. Finished fixes show up here before they go out.
 
 We're actively working on this. Every fix gets posted here, newest first.
 
+**28 December 2026**
+
+- 🔧 **Prison:** the hole behind the poster now works for both of you. The game no longer freezes when one of you is in the hole and the other is right in front of it.
+- 🔧 **Prison:** holding the stick forward while tearing the poster off no longer throws you out of the level.
+- 🔧 **Vents:** you can crawl back out while your partner is still inside. Before, you had to wait until they had left at the other end.
+
 **27 December 2026**
 
 - 🔧 **Hearing:** guards hear you again after you load a save. If you had quit the game in between, they could stay deaf for a long time. This bug is in the original game too.
@@ -152,8 +158,6 @@ Bring your partner to you while they're in the water, and they now land on their
 ## Where it stands
 
 The missions load and run in co-op, and new fixes are going in all the time. **It's been tested with two players on two PCs.** It's still a test version, so expect bugs, and expect them to get fixed.
-
-**Known problem, prison:** a player can get stuck in the hole behind the poster, and the game can freeze if you're both right next to it. For now, go through one at a time, standing up, with your partner a few steps back.
 
 ⭐ **Star this page** to keep it handy, or click **Watch** to hear when it changes.
 
