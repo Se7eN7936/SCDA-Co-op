@@ -29,7 +29,8 @@ We're actively working on this. Every fix gets posted here, newest first.
 - 🔧 **JBA HQ:** sleeping guards stay asleep when player 2 walks past.
 - 🔧 **JBA HQ:** in the last part, player 2 starts on the ground next to the van instead of on its roof.
 - 🔧 **JBA HQ:** only player 1 has to close the guidelines page at the start of a mission.
-- 🔧 **Resolution:** the resolution box in the video options works in co-op. Pick anything from 640x480 up to 4K, even in the middle of a mission, and it changes for both of you at once. Before, the box could be empty.
+- 🔧 **Resolution:** the resolution box in the video options works in co-op. Pick anything from 640x480 up to 4K, even in the middle of a mission. Before, the box could be empty.
+- 🔧 **Your own resolution:** each of you now plays in your own resolution, so a 1440p screen and a 1080p screen go together fine. Changing yours no longer changes your partner's. If your screens have different shapes, player 2 may get black bars, so you both see the same amount of the level.
 - 🔧 **Prison:** the hole behind the poster now works for both of you. The game no longer freezes when one of you is in the hole and the other is right in front of it.
 - 🔧 **Prison:** holding the stick forward while tearing the poster off no longer throws you out of the level.
 - 🔧 **Vents:** you can crawl back out while your partner is still inside. Before, you had to wait until they had left at the other end.
