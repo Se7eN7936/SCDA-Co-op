@@ -20,6 +20,8 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **28 December 2026**
 
+- 🔧 **Sudden saving and reloading:** the game sometimes stopped to save and reload by itself because the two PCs had drifted apart. We found and fixed two causes, and our test runs through every mission stayed in sync.
+- 🔧 **Computers:** when one of you reads a computer, the level no longer disappears for the other.
 - 🔧 **New York:** after "Load last save", player 2 now ends up on deck with player 1. Before, they were left on the ladder or fell into the water, which failed the mission.
 - 🔧 **Shanghai:** player 1 no longer gets stuck for good after landing on the hotel roof.
 - 🔧 **Prison:** fixed another random crash, this one right as the mission starts. It's a bug from the original game.
