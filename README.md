@@ -12,7 +12,7 @@ One of you hacks the door while the other watches the corridor. One slips throug
 
 ## Upcoming update
 
-- 🔧 **Vents:** if one of you wants out while the other keeps pushing in, the one inside now climbs out first. Until now you blocked each other until someone stepped back.
+Nothing waiting right now. Finished fixes show up here before they go out.
 
 ## Latest updates
 
@@ -23,6 +23,7 @@ We're actively working on this. Every fix gets posted here, newest first.
 - 🔧 **Prison:** the hole behind the poster now works for both of you. The game no longer freezes when one of you is in the hole and the other is right in front of it.
 - 🔧 **Prison:** holding the stick forward while tearing the poster off no longer throws you out of the level.
 - 🔧 **Vents:** you can crawl back out while your partner is still inside. Before, you had to wait until they had left at the other end.
+- 🔧 **Vents:** if one of you wants out while the other keeps pushing in, the one inside now climbs out first. Before, you blocked each other until someone stepped back.
 
 **27 December 2026**
 
