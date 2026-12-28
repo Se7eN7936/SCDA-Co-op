@@ -12,7 +12,7 @@ One of you hacks the door while the other watches the corridor. One slips throug
 
 ## Upcoming update
 
-Nothing waiting right now. Finished fixes show up here before they go out.
+- 🔧 **Vents:** if one of you wants out while the other keeps pushing in, the one inside now climbs out first. Until now you blocked each other until someone stepped back.
 
 ## Latest updates
 
@@ -106,6 +106,22 @@ Jamie leads the way, but player 2 has walked off. Before, nobody cared. Now Jami
 | Before: Jamie ignores player 2 | After: "Follow Jamie", and trust is dropping |
 |---|---|
 | ![Jamie at the top of the stairs with his arms crossed, looking away from player 2](pictures/follow-before.jpg) | ![Jamie facing player 2, with the JBA trust bar going down](pictures/follow-after.jpg) |
+
+**Prison: the hole behind the poster works for two**
+
+If one of you was in the hole and the other stepped right up to it, the game froze for good. Now you can both use it, in and out.
+
+| Before: the last picture before the game freezes | After: player 1 climbs back out next to player 2 |
+|---|---|
+| ![Player 2 standing at the hole while player 1's legs stick out of it](pictures/hole-before.jpg) | ![Player 1 climbing out of the hole beside player 2](pictures/hole-after.jpg) |
+
+**Prison: tearing the poster no longer throws you out of the level**
+
+If you kept the stick pushed forward while tearing the poster off, you ended up floating below the prison, with no way back. Now you simply climb in.
+
+| Before: under the prison, looking up at it | After: climbing into the hole |
+|---|---|
+| ![The whole prison seen from far below, hanging in a cloudy sky](pictures/poster-before.jpg) | ![Player 1 climbing head first into the hole behind the torn poster](pictures/poster-after.jpg) |
 
 **Prison: no more teleporting out of your cell**
 
