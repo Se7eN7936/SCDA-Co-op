@@ -20,6 +20,7 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **28 December 2026**
 
+- 🔧 **Resolution:** the resolution box in the video options works in co-op. Pick anything from 640x480 up to 4K, even in the middle of a mission, and it changes for both of you at once. Before, the box could be empty.
 - 🔧 **Prison:** the hole behind the poster now works for both of you. The game no longer freezes when one of you is in the hole and the other is right in front of it.
 - 🔧 **Prison:** holding the stick forward while tearing the poster off no longer throws you out of the level.
 - 🔧 **Vents:** you can crawl back out while your partner is still inside. Before, you had to wait until they had left at the other end.
