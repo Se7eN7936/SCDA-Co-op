@@ -18,6 +18,10 @@ Nothing waiting right now. Finished fixes show up here before they go out.
 
 We're actively working on this. Every fix gets posted here, newest first.
 
+**29 December 2026**
+
+- 🔧 **Kinshasa:** in the second part, fallen soldiers no longer reappear right in front of you. Reinforcements only show up where neither of you is looking, and not close to either of you.
+
 **28 December 2026**
 
 - 🔧 **Sudden saving and reloading:** the game sometimes stopped to save and reload by itself because the two PCs had drifted apart. We found and fixed two causes, and our test runs through every mission stayed in sync.
