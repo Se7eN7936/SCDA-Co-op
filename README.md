@@ -22,6 +22,11 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 - 🎮 **Controller vibration:** controllers now shake in co-op, for both players. You each feel your own shots and hits, and explosions around you.
 - 🔧 **Kinshasa:** in the second part, fallen soldiers no longer reappear right in front of you. Reinforcements only show up where neither of you is looking, and not close to either of you.
+- 🔧 **Hacking together:** you can both hack at the same time, each with your own digits and timer. Before, one of you had to wait until the other was done.
+- 🔧 **Clear view:** your screen no longer goes dark and blurry while your partner is hacking or cracking a safe.
+- 🔧 **Safes:** one of you at a time now. If you both started on the same safe, the first one could never let go of it again.
+- 🔧 **Random crash:** in JBA HQ, the game could crash when player 2 opened Emile's safe. It depended on what you had used first after starting the game, so it looked completely random.
+- 🔧 **Staying in sync:** a guard's shot could hit something on one PC and miss it on the other, and the two games drifted apart. That's fixed, along with two smaller causes. New York can still drift now and then in a long shootout, and we're on it.
 
 **28 December 2026**
 
@@ -106,6 +111,14 @@ We're actively working on this. Every fix gets posted here, newest first.
 🔧 **Fixes for a 2006 classic.** A random crash in the prison mission is gone, the equipment wheel stays together in widescreen, and sound settings open in the middle of a mission.
 
 ## Before and after
+
+**A clear view while your partner hacks**
+
+Player 2 is hacking a door somewhere else in the building. Before, player 1's screen went dark and blurry the whole time, as if they were the one hacking.
+
+| Before: dark and blurry | After: nothing changes for you |
+|---|---|
+| ![Emile's office, dark and out of focus](pictures/screen-before.jpg) | ![The same view of Emile's office, sharp](pictures/screen-after.jpg) |
 
 **JBA HQ: guards no longer see you through walls**
 
