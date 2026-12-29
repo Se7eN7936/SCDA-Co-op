@@ -20,6 +20,7 @@ We're actively working on this. Every fix gets posted here, newest first.
 
 **29 December 2026**
 
+- 🎮 **Controller vibration:** controllers now shake in co-op, for both players. You each feel your own shots and hits, and explosions around you.
 - 🔧 **Kinshasa:** in the second part, fallen soldiers no longer reappear right in front of you. Reinforcements only show up where neither of you is looking, and not close to either of you.
 
 **28 December 2026**
