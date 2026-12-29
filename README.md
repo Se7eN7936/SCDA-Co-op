@@ -26,7 +26,7 @@ We're actively working on this. Every fix gets posted here, newest first.
 - 🔧 **Clear view:** your screen no longer goes dark and blurry while your partner is hacking or cracking a safe.
 - 🔧 **Safes:** one of you at a time now. If you both started on the same safe, the first one could never let go of it again.
 - 🔧 **Random crash:** in JBA HQ, the game could crash when player 2 opened Emile's safe. It depended on what you had used first after starting the game, so it looked completely random.
-- 🔧 **Staying in sync:** a guard's shot could hit something on one PC and miss it on the other, and the two games drifted apart. That's fixed, along with two smaller causes. New York can still drift now and then in a long shootout, and we're on it.
+- 🔧 **Staying in sync:** a guard's shot could hit something on one PC and miss it on the other, and the two games drifted apart. That's fixed, along with two smaller causes. New York can still drift in a long shootout. It's rare (2 of more than 100 test runs), and we're on it.
 
 **28 December 2026**
 
