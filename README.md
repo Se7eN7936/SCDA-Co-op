@@ -18,6 +18,10 @@ Nothing waiting right now. Finished fixes show up here before they go out.
 
 We're actively working on this. Every fix gets posted here, newest first.
 
+**2 January 2027**
+
+- 🏆 **Achievements:** all 21 campaign achievements from the Xbox 360 version are in, worth 600 G. You'll find them in the pause menu, and you earn them together: finish a mission and the achievement pops up for both of you. Missions you finished before this update don't count, so you have a reason to go back in.
+
 **29 December 2026**
 
 - 🎮 **Controller vibration:** controllers now shake in co-op, for both players. You each feel your own shots and hits, and explosions around you.
@@ -105,6 +109,8 @@ We're actively working on this. Every fix gets posted here, newest first.
 🕵️ **Stealth that knows there are two of you.** At JBA HQ, guards judge each player by where that player is, so your partner's mistake doesn't blow your cover.
 
 🚀 **A simple launcher.** Host, join and update in one window. No typing commands, no copying files around.
+
+🏆 **Achievements the PC version never had.** The 21 campaign achievements from the Xbox 360, earned together and listed in the pause menu.
 
 🕹️ **Controller support where the PC version fell short.** Hackpads, keypads, choice menus and the options pages all work with a controller.
 
